@@ -1,0 +1,11 @@
+venv/
+catboost_info/
+
+__pycache__/
+.ipynb_checkpoints/
+
+train.csv
+test_x.csv
+
+*.pkl
+*.cbm
